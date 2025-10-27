@@ -1,4 +1,4 @@
-# AgriChain Supply Chain Platform
+Blockchain-Driven-Agri-Traceability
 
 A blockchain-based agricultural supply chain platform that enables transparent tracking of produce from farm to consumer using QR codes and immutable blockchain records.
 
